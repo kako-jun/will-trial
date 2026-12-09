@@ -1,0 +1,27 @@
+# WILL
+
+このリポジトリの作者は、更新を続けられなくなったときの扱いをここに書いておきます。
+
+- このリポジトリは消さずに、読めるまま残してください。
+
+```will
+format = "will/0"
+seq = 1                # 書き換えるたびに増やす
+author = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE02tguyfUSbs6fqK/Kvj7wltNfUtIcdjFGIPA7Yn53Q"
+
+[pulse]
+warn_after = "30d"     # 脈が途絶えてから警告まで
+grace = "30d"          # 警告から発動まで
+
+[[owned]]
+id = "repo"
+kind = "github-repo"
+ref = "github.com/kako-jun/will-trial"
+action = "preserve"
+```
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgTTa2C7J9RJuzp+or8q+PvCW019
+S0hx2MUYg8DtifndAAAAAJd2lsbC1maWxlAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1l
+ZDI1NTE5AAAAQKGPajyBClLHXhgNvlxiJVvJCZpW/c7kOlSOlY1i1ytv30fFkg/VKk0JSJ
+hT8n0ITsMQ9S0Chpp22VoCg34pxQA=
+-----END SSH SIGNATURE-----
